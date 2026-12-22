@@ -32,6 +32,8 @@ if(tesseract_planning_examples_FOUND)
 
   add_example(${PROJECT_NAME}_basic_cartesian_example_node src/basic_cartesian_example_node.cpp)
   add_example(${PROJECT_NAME}_car_seat_example_node src/car_seat_example_node.cpp)
+  add_example(${PROJECT_NAME}_diff_drive_mobile_manipulator_example_node
+              src/diff_drive_mobile_manipulator_example_node.cpp)
   add_example(${PROJECT_NAME}_freespace_hybrid_example_node src/freespace_hybrid_example_node.cpp)
   add_example(${PROJECT_NAME}_freespace_ompl_example_node src/freespace_ompl_example_node.cpp)
   add_example(${PROJECT_NAME}_glass_upright_example_node src/glass_upright_example_node.cpp)
@@ -49,6 +51,7 @@ if(tesseract_planning_examples_FOUND)
     TARGETS
       ${PROJECT_NAME}_basic_cartesian_example_node
       ${PROJECT_NAME}_car_seat_example_node
+      ${PROJECT_NAME}_diff_drive_mobile_manipulator_example_node
       ${PROJECT_NAME}_freespace_hybrid_example_node
       ${PROJECT_NAME}_freespace_ompl_example_node
       ${PROJECT_NAME}_glass_upright_example_node
